@@ -10,6 +10,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 
 import numpy as np
 
@@ -17,6 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
 import drivers  # noqa: E402
 import fit  # noqa: E402
+import nowcast  # noqa: E402
 import registry  # noqa: E402
 
 failures = []
@@ -49,6 +51,18 @@ acc = drivers.Accumulator({"type": "gdd", "base": 10, "upper": None, "start": {"
 for d in range(1, 120):
     acc.step(d, np.full((1, 1), 30.0), np.full((1, 1), 20.0), None)
 check(acc.started.all() and 0 < float(acc.value[0, 0]) < 15 * 30, "photoperiod biofix starts accumulation in spring")
+
+# Before the year's first observations, every driver starts from zero on Jan 1.
+with tempfile.TemporaryDirectory() as tmp:
+    os.makedirs(os.path.join(tmp, "years"))
+    np.savez(os.path.join(tmp, "years", "2026.npz"), lat=lat, valid=np.ones((1, 1), bool), last_date="2026-12-21")
+    keep, nowcast.CACHE = nowcast.CACHE, tmp
+    evs, gen = registry.grid_events(), registry.load()[0].get("drivers", [])
+    st, grids = nowcast.load_year(2027, evs, gen)
+    nowcast.CACHE = keep
+    want = {drivers.accumulator_key(x["model"]) for x in evs + gen}
+    check(st["last_doy"] == 0 and set(st["keys"]) == want, "new year starts every driver on Jan 1")
+    check(all(not st[f"value_{n}"].any() for n in range(len(st["keys"]))) and not grids["doy"].any(), "new year starts from zero")
 
 # Fitting recovers a planted threshold and beats the calendar model.
 rng = np.random.default_rng(0)

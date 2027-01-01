@@ -11,6 +11,8 @@ Starts from each accumulator's state on the last day of NOAA nClimGrid data
   3. projects degree-day and chilling drivers to Dec 31 with the 1991-2020
      daily climatology of each driver (clim.npz). Rain-driven events are not
      projected past the forecast.
+In early January, before NOAA posts the new year's first file, every driver
+starts from zero on Jan 1 and steps 1-3 cover the whole year.
 Every event's date gets a source code: 1 observed, 2 provisional, 3 forecast,
 4 projected from normals, 0 not expected this year.
 
@@ -120,6 +122,35 @@ def clim_increment(coef, doy):
     return np.maximum(0.0, np.tensordot(b, coef, axes=(0, 0)))
 
 
+def load_year(year, events, general):
+    """(state, grids) through the last observed day of `year`.
+
+    Before NOAA's first file of the year, an empty Jan 1 start on the previous
+    year's grid, dated to the last day observed then.
+    """
+    spath = os.path.join(CACHE, "state", f"{year}.npz")
+    if os.path.exists(spath):
+        return np.load(spath), np.load(os.path.join(CACHE, "years", f"{year}.npz"))
+    prev = np.load(os.path.join(CACHE, "years", f"{year - 1}.npz"))
+    lat, valid = prev["lat"], prev["valid"]
+    print(f"{year}: no observations yet, starting from zero on Jan 1", flush=True)
+    st = dict(lat=lat, valid=valid, last_doy=0, last_date=str(prev["last_date"]), keys=[])
+    for m in [e["model"] for e in events] + [g["model"] for g in general]:
+        k = drivers.accumulator_key(m)
+        if k in st["keys"]:
+            continue
+        n = len(st["keys"])
+        acc = drivers.Accumulator(m, lat, valid.shape, year)
+        st["keys"].append(k)
+        st[f"value_{n}"], st[f"started_{n}"] = acc.value, acc.started
+        if acc.t == "precip":
+            st[f"window_{n}"] = acc.window
+    grids = dict(event_ids=[e["key"] for e in events],
+                 doy=np.zeros((len(events),) + valid.shape, np.uint16),
+                 general=np.zeros((len(general),) + valid.shape, np.float32))
+    return st, grids
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", help="treat this date as today (default: UTC today)")
@@ -127,8 +158,6 @@ def main():
     today = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(dt.timezone.utc).date()
     year = today.year
     today_doy = today.timetuple().tm_yday
-    st = np.load(os.path.join(CACHE, "state", f"{year}.npz"))
-    grids = np.load(os.path.join(CACHE, "years", f"{year}.npz"))
     clim = np.load(os.path.join(CACHE, "clim.npz"))
     clim_coef = {k: clim["coef"][n] for n, k in enumerate(clim["keys"])}
     import json
@@ -136,6 +165,7 @@ def main():
     reg, _ = registry.load()
     events = registry.grid_events()
     general = reg.get("drivers", [])
+    st, grids = load_year(year, events, general)
     lat = st["lat"]
     valid = st["valid"]
     shape = valid.shape
