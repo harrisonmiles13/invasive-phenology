@@ -153,7 +153,7 @@ def run_year(year, mode, workdir, harm=None):
                     harm["sums"][key][p] += np.nan_to_num(v - prev[key])
                     prev[key] = v.copy()
             last_date = str(np.datetime_as_string(times[i], unit="D"))
-    if stepper is None:
+    if day == 0:  # no file, or a file with no observed days yet
         print(f"{year}: no nClimGrid data yet, skipped", flush=True)
         return
     complete = (last_date or "").endswith("12-31")
