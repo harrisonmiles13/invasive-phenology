@@ -1,0 +1,2455 @@
+{
+ "slf": {
+  "Nymph": {
+   "kind": "literature",
+   "event": "hatch_first",
+   "n": 15000,
+   "early": 0.0014122394082044384,
+   "early_7d": 0.0008069939475453934,
+   "median_after_onset": 60.0,
+   "unreached": 130
+  },
+  "Adult": {
+   "kind": "literature",
+   "event": "adult",
+   "n": 15000,
+   "early": 0.03466286799620133,
+   "early_7d": 0.016619183285849954,
+   "median_after_onset": 52.0,
+   "unreached": 258
+  }
+ },
+ "eab": {
+  "Adult": {
+   "kind": "literature",
+   "event": "adult_first",
+   "n": 181,
+   "early": 0.09444444444444444,
+   "early_7d": 0.07222222222222222,
+   "median_after_onset": 21.0,
+   "unreached": 1
+  }
+ },
+ "alb": {
+  "Adult": {
+   "kind": "literature",
+   "event": "adult_first",
+   "n": 3,
+   "early": 0.0,
+   "early_7d": 0.0,
+   "median_after_onset": 59.0,
+   "unreached": 0
+  }
+ },
+ "jb": {
+  "Adult": {
+   "kind": "literature",
+   "event": "adult_first",
+   "n": 5463,
+   "early": 0.02817160743877739,
+   "early_7d": 0.007549254280979562,
+   "median_after_onset": 31.0,
+   "unreached": 32
+  }
+ },
+ "lbam": {
+  "Adult": {
+   "kind": "literature",
+   "event": "adult_first",
+   "n": 159,
+   "early": 0.07051282051282051,
+   "early_7d": 0.04487179487179487,
+   "median_after_onset": 156.0,
+   "unreached": 3
+  }
+ },
+ "bmsb": {
+  "Nymph": {
+   "kind": "literature",
+   "event": "ovip",
+   "n": 3516,
+   "early": 0.011717633609602743,
+   "early_7d": 0.008573878250928837,
+   "median_after_onset": 81.0,
+   "unreached": 17
+  }
+ },
+ "buffelgrass": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 18,
+   "n_test": 15,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2013,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "spongy": {
+  "Larva": {
+   "kind": "fitted",
+   "n_train": 5145,
+   "n_test": 2742,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 14.408825674690007,
+    "coverage": 0.8388037928519329,
+    "width": 43.443836615609044,
+    "early": 0.10138584974471189,
+    "region_error": 7.3122807017543865,
+    "regions": 57
+   },
+   "test_null": {
+    "mae": 18.464259664478483,
+    "coverage": 0.712618526622903,
+    "width": 44.0,
+    "early": 0.2512764405543399,
+    "region_error": 12.346491228070175
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 9.3485728021978,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 9.099951694139193
+  },
+  "Adult": {
+   "kind": "fitted",
+   "n_train": 3457,
+   "n_test": 1439,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 11.302293259207783,
+    "coverage": 0.8297428769979153,
+    "width": 29.726198749131342,
+    "early": 0.05281445448227936,
+    "region_error": 8.291111111111112,
+    "regions": 45
+   },
+   "test_null": {
+    "mae": 12.442668519805421,
+    "coverage": 0.655316191799861,
+    "width": 32.0,
+    "early": 0.27797081306462823,
+    "region_error": 10.366666666666667
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 8.76367940724677,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 6.618116870170228
+  }
+ },
+ "btm": {
+  "Larva": {
+   "kind": "fitted",
+   "n_train": 2,
+   "n_test": 49,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2023,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Adult": {
+   "kind": "fitted",
+   "n_train": 593,
+   "n_test": 0,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 18.764375,
+   "years": [
+    2022,
+    2026
+   ],
+   "cv_error": 16.126875000000002
+  }
+ },
+ "esb": {
+  "Adult": {
+   "kind": "fitted",
+   "n_train": 127,
+   "n_test": 71,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 63.61971830985915,
+    "coverage": 0.8591549295774648,
+    "width": 245.73239436619718,
+    "early": 0.07042253521126761,
+    "region_error": 49.2,
+    "regions": 1
+   },
+   "test_null": {
+    "mae": 64.01408450704226,
+    "coverage": 0.7605633802816901,
+    "width": 212.99999999999997,
+    "early": 0.16901408450704225,
+    "region_error": 47.5
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 43.28333333333334,
+   "years": [
+    2013,
+    2026
+   ],
+   "cv_error": 39.449999999999996
+  }
+ },
+ "hwa": {
+  "Egg": {
+   "kind": "fitted",
+   "n_train": 6,
+   "n_test": 2,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2020,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Adult": {
+   "kind": "fitted",
+   "n_train": 7,
+   "n_test": 6,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2021,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "toh": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 166,
+   "n_test": 0,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 23.45,
+   "years": [
+    2017,
+    2026
+   ],
+   "cv_error": 21.8
+  },
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 149,
+   "n_test": 51,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 20.705882352941178,
+    "coverage": 0.6666666666666666,
+    "width": 29.45098039215686,
+    "early": 0.11764705882352941,
+    "region_error": null,
+    "regions": 0
+   },
+   "test_null": {
+    "mae": 18.80392156862745,
+    "coverage": 0.7058823529411765,
+    "width": 44.0,
+    "early": 0.23529411764705882,
+    "region_error": null
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": null,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 11.808073089767312
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1006,
+   "n_test": 359,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 37.373259052924794,
+    "coverage": 0.7966573816155988,
+    "width": 145.64066852367688,
+    "early": 0.10584958217270195,
+    "region_error": 10.707142857142859,
+    "regions": 7
+   },
+   "test_null": {
+    "mae": 36.92479108635097,
+    "coverage": 0.7771587743732591,
+    "width": 113.0,
+    "early": 0.07799442896935933,
+    "region_error": 22.157142857142855
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 16.697166666666668,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 16.3845
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 14,
+   "n_test": 52,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2020,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "garlic_mustard": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 3248,
+   "n_test": 2144,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 11.359141791044776,
+    "coverage": 0.8236940298507462,
+    "width": 28.84188432835821,
+    "early": 0.06763059701492537,
+    "region_error": 6.938461538461539,
+    "regions": 65
+   },
+   "test_null": {
+    "mae": 10.811567164179104,
+    "coverage": 0.8348880597014925,
+    "width": 38.0,
+    "early": 0.08395522388059702,
+    "region_error": 9.910769230769231
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 9.681459899749372,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 6.847211779448622
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 675,
+   "n_test": 476,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 22.775210084033613,
+    "coverage": 0.842436974789916,
+    "width": 73.36974789915966,
+    "early": 0.10714285714285714,
+    "region_error": 11.952631578947367,
+    "regions": 19
+   },
+   "test_null": {
+    "mae": 19.607142857142858,
+    "coverage": 0.8865546218487395,
+    "width": 85.0,
+    "early": 0.06932773109243698,
+    "region_error": 12.20263157894737
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 39.64375,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 30.76145833333333
+  }
+ },
+ "knotweed": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 487,
+   "n_test": 262,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 17.927480916030536,
+    "coverage": 0.7595419847328244,
+    "width": 45.47328244274809,
+    "early": 0.14122137404580154,
+    "region_error": 6.833333333333333,
+    "regions": 9
+   },
+   "test_null": {
+    "mae": 18.3206106870229,
+    "coverage": 0.767175572519084,
+    "width": 47.0,
+    "early": 0.12595419847328243,
+    "region_error": 8.350000000000001
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 14.068750000000001,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 12.191666666666666
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 209,
+   "n_test": 102,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 25.137254901960784,
+    "coverage": 0.7254901960784313,
+    "width": 78.59803921568627,
+    "early": 0.16666666666666666,
+    "region_error": 10.524999999999999,
+    "regions": 4
+   },
+   "test_null": {
+    "mae": 24.96078431372549,
+    "coverage": 0.7450980392156863,
+    "width": 73.0,
+    "early": 0.1568627450980392,
+    "region_error": 10.774999999999999
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 11.820833333333331,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 11.193749999999998
+  }
+ },
+ "multiflora_rose": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1631,
+   "n_test": 1483,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 7.202292650033716,
+    "coverage": 0.8577208361429535,
+    "width": 17.48550236008092,
+    "early": 0.10856372218476062,
+    "region_error": 2.8785714285714286,
+    "regions": 63
+   },
+   "test_null": {
+    "mae": 13.595414699932569,
+    "coverage": 0.811193526635199,
+    "width": 44.0,
+    "early": 0.1341874578556979,
+    "region_error": 15.15238095238095
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 15.597976190476192,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 3.0430208333333337
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1182,
+   "n_test": 952,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 49.90546218487395,
+    "coverage": 0.8602941176470589,
+    "width": 183.79936974789916,
+    "early": 0.05042016806722689,
+    "region_error": 39.96451612903226,
+    "regions": 31
+   },
+   "test_null": {
+    "mae": 39.694327731092436,
+    "coverage": 0.8802521008403361,
+    "width": 175.89999999999998,
+    "early": 0.05777310924369748,
+    "region_error": 31.645161290322577
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 35.587329725829726,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 41.07456565656565
+  }
+ },
+ "jap_honeysuckle": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1618,
+   "n_test": 904,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 40.92367256637168,
+    "coverage": 0.7157079646017699,
+    "width": 129.1150442477876,
+    "early": 0.19469026548672566,
+    "region_error": 12.265000000000002,
+    "regions": 30
+   },
+   "test_null": {
+    "mae": 45.83849557522124,
+    "coverage": 0.7533185840707964,
+    "width": 156.0,
+    "early": 0.16371681415929204,
+    "region_error": 24.925000000000004
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 23.820113636363637,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 10.554772727272727
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 446,
+   "n_test": 125,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 36.088,
+    "coverage": 0.8,
+    "width": 89.464,
+    "early": 0.16,
+    "region_error": 16.133333333333336,
+    "regions": 3
+   },
+   "test_null": {
+    "mae": 35.968,
+    "coverage": 0.768,
+    "width": 84.5,
+    "early": 0.152,
+    "region_error": 16.3
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 19.017500000000002,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 19.642500000000002
+  }
+ },
+ "amur_honeysuckle": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 189,
+   "n_test": 0,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 13.1875,
+   "years": [
+    2016,
+    2026
+   ],
+   "cv_error": 6.637499999999999
+  },
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1104,
+   "n_test": 647,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 20.024729520865534,
+    "coverage": 0.8021638330757341,
+    "width": 72.89799072642967,
+    "early": 0.08500772797527048,
+    "region_error": 5.024,
+    "regions": 25
+   },
+   "test_null": {
+    "mae": 26.462132921174653,
+    "coverage": 0.8114374034003091,
+    "width": 103.70000000000005,
+    "early": 0.07573415765069552,
+    "region_error": 19.478
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 21.46736111111111,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 3.7851388888888904
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 3964,
+   "n_test": 2425,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 27.920824742268042,
+    "coverage": 0.8820618556701031,
+    "width": 93.13690721649485,
+    "early": 0.055257731958762886,
+    "region_error": 18.963709677419356,
+    "regions": 62
+   },
+   "test_null": {
+    "mae": 27.737319587628868,
+    "coverage": 0.8853608247422681,
+    "width": 94.0,
+    "early": 0.049484536082474224,
+    "region_error": 19.144354838709678
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 19.71672297297297,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 19.994724903474903
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 1109,
+   "n_test": 898,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 31.710467706013365,
+    "coverage": 0.6525612472160356,
+    "width": 62.05233853006681,
+    "early": 0.321826280623608,
+    "region_error": 24.816666666666666,
+    "regions": 30
+   },
+   "test_null": {
+    "mae": 31.485523385300667,
+    "coverage": 0.6536748329621381,
+    "width": 59.0,
+    "early": 0.3151447661469933,
+    "region_error": 24.35
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 28.684375,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 28.3484375
+  }
+ },
+ "barberry": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 8,
+   "n_test": 34,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2018,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 319,
+   "n_test": 174,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 6.982758620689655,
+    "coverage": 0.7528735632183908,
+    "width": 16.82183908045977,
+    "early": 0.20114942528735633,
+    "region_error": 3.219999999999999,
+    "regions": 5
+   },
+   "test_null": {
+    "mae": 10.666666666666666,
+    "coverage": 0.8275862068965517,
+    "width": 36.19999999999999,
+    "early": 0.09770114942528736,
+    "region_error": 7.0
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 11.474999999999998,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 4.618749999999999
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1154,
+   "n_test": 766,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 50.01566579634465,
+    "coverage": 0.8342036553524804,
+    "width": 188.68668407310705,
+    "early": 0.0783289817232376,
+    "region_error": 48.82333333333334,
+    "regions": 30
+   },
+   "test_null": {
+    "mae": 34.422976501305484,
+    "coverage": 0.8590078328981723,
+    "width": 169.39999999999998,
+    "early": 0.07180156657963446,
+    "region_error": 38.00333333333332
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 35.597142857142856,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 47.40580357142857
+  }
+ },
+ "autumn_olive": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1072,
+   "n_test": 446,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 12.692825112107624,
+    "coverage": 0.7914798206278026,
+    "width": 19.271300448430495,
+    "early": 0.15022421524663676,
+    "region_error": 3.4499999999999997,
+    "regions": 18
+   },
+   "test_null": {
+    "mae": 16.40134529147982,
+    "coverage": 0.820627802690583,
+    "width": 49.0,
+    "early": 0.13452914798206278,
+    "region_error": 13.866666666666665
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 15.994166666666667,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 3.8979166666666663
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1534,
+   "n_test": 582,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 24.31786941580756,
+    "coverage": 0.8384879725085911,
+    "width": 93.4553264604811,
+    "early": 0.05154639175257732,
+    "region_error": 22.768181818181812,
+    "regions": 22
+   },
+   "test_null": {
+    "mae": 24.627147766323024,
+    "coverage": 0.852233676975945,
+    "width": 98.0,
+    "early": 0.037800687285223365,
+    "region_error": 23.62045454545454
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 18.91290750915751,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 17.80628663003663
+  }
+ },
+ "russian_olive": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 62,
+   "n_test": 42,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2015,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 141,
+   "n_test": 115,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 44.130434782608695,
+    "coverage": 0.7304347826086957,
+    "width": 122.19130434782609,
+    "early": 0.06086956521739131,
+    "region_error": 44.383333333333326,
+    "regions": 3
+   },
+   "test_null": {
+    "mae": 44.19130434782609,
+    "coverage": 0.7304347826086957,
+    "width": 120.0,
+    "early": 0.06956521739130435,
+    "region_error": 43.71666666666666
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": null,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": 34.49739256678281
+  }
+ },
+ "loosestrife": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 2160,
+   "n_test": 1540,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 19.45909090909091,
+    "coverage": 0.7974025974025974,
+    "width": 61.062987012987016,
+    "early": 0.11753246753246753,
+    "region_error": 11.05531914893617,
+    "regions": 47
+   },
+   "test_null": {
+    "mae": 19.62922077922078,
+    "coverage": 0.8064935064935065,
+    "width": 61.0,
+    "early": 0.10844155844155844,
+    "region_error": 10.029787234042553
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 8.001365079365078,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 8.515227513227511
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 163,
+   "n_test": 0,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": null,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": 34.100499076442176
+  }
+ },
+ "kudzu": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 146,
+   "n_test": 68,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 30.5,
+    "coverage": 0.47058823529411764,
+    "width": 62.779411764705884,
+    "early": 0.2647058823529412,
+    "region_error": null,
+    "regions": 0
+   },
+   "test_null": {
+    "mae": 22.573529411764707,
+    "coverage": 0.7205882352941176,
+    "width": 58.0,
+    "early": 0.17647058823529413,
+    "region_error": null
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 22.612499999999997,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 11.237499999999997
+  }
+ },
+ "callery_pear": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 284,
+   "n_test": 311,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 16.533762057877812,
+    "coverage": 0.7588424437299035,
+    "width": 31.54662379421222,
+    "early": 0.14790996784565916,
+    "region_error": 5.591666666666666,
+    "regions": 6
+   },
+   "test_null": {
+    "mae": 19.54983922829582,
+    "coverage": 0.9131832797427653,
+    "width": 59.0,
+    "early": 0.028938906752411574,
+    "region_error": 19.575
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 19.783333333333335,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": 3.2833333333333363
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 223,
+   "n_test": 230,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 50.34782608695652,
+    "coverage": 0.9217391304347826,
+    "width": 331.7695652173913,
+    "early": 0.0,
+    "region_error": 96.65,
+    "regions": 4
+   },
+   "test_null": {
+    "mae": 50.43043478260869,
+    "coverage": 0.7956521739130434,
+    "width": 175.8,
+    "early": 0.11304347826086956,
+    "region_error": 26.55
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": null,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 47.832163601079415
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 134,
+   "n_test": 0,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 16.85000000000001,
+   "years": [
+    2017,
+    2026
+   ],
+   "cv_error": 17.549999999999997
+  }
+ },
+ "stiltgrass": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 130,
+   "n_test": 0,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 9.424999999999997,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 8.899999999999999
+  }
+ },
+ "spotted_knapweed": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 776,
+   "n_test": 695,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 30.279136690647483,
+    "coverage": 0.7424460431654676,
+    "width": 88.33956834532374,
+    "early": 0.11798561151079137,
+    "region_error": 17.558695652173913,
+    "regions": 23
+   },
+   "test_null": {
+    "mae": 30.684892086330937,
+    "coverage": 0.7654676258992805,
+    "width": 91.5,
+    "early": 0.09352517985611511,
+    "region_error": 17.965217391304346
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 14.4465,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 14.136833333333334
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 146,
+   "n_test": 0,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": null,
+   "years": [
+    2018,
+    2026
+   ],
+   "cv_error": 44.85643578643579
+  }
+ },
+ "yellow_starthistle": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 373,
+   "n_test": 285,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 40.04210526315789,
+    "coverage": 0.7964912280701755,
+    "width": 129.46666666666667,
+    "early": 0.06315789473684211,
+    "region_error": 16.720000000000002,
+    "regions": 5
+   },
+   "test_null": {
+    "mae": 36.63157894736842,
+    "coverage": 0.8947368421052632,
+    "width": 149.4,
+    "early": 0.07017543859649122,
+    "region_error": 12.810000000000002
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 18.696875000000002,
+   "years": [
+    2013,
+    2026
+   ],
+   "cv_error": 15.901041666666668
+  }
+ },
+ "leafy_spurge": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 189,
+   "n_test": 0,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 26.266666666666666,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 14.975
+  }
+ },
+ "cheatgrass": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 36,
+   "n_test": 17,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2018,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 111,
+   "n_test": 115,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 49.678260869565214,
+    "coverage": 0.7130434782608696,
+    "width": 107.11304347826086,
+    "early": 0.05217391304347826,
+    "region_error": 83.425,
+    "regions": 2
+   },
+   "test_null": {
+    "mae": 59.08695652173913,
+    "coverage": 0.5391304347826087,
+    "width": 122.0,
+    "early": 0.23478260869565218,
+    "region_error": 83.3
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": null,
+   "years": [
+    2013,
+    2026
+   ],
+   "cv_error": 41.59104308390023
+  }
+ },
+ "canada_thistle": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1096,
+   "n_test": 791,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 33.7597977243995,
+    "coverage": 0.7522123893805309,
+    "width": 107.76106194690266,
+    "early": 0.1213653603034134,
+    "region_error": 15.5,
+    "regions": 29
+   },
+   "test_null": {
+    "mae": 30.782553729456385,
+    "coverage": 0.7800252844500632,
+    "width": 92.0,
+    "early": 0.10872313527180784,
+    "region_error": 15.50344827586207
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 15.160636363636366,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 12.834878787878788
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 319,
+   "n_test": 314,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 35.445859872611464,
+    "coverage": 0.7770700636942676,
+    "width": 110.82165605095541,
+    "early": 0.08598726114649681,
+    "region_error": 24.66,
+    "regions": 5
+   },
+   "test_null": {
+    "mae": 32.044585987261144,
+    "coverage": 0.7579617834394905,
+    "width": 90.19999999999999,
+    "early": 0.07006369426751592,
+    "region_error": 26.51
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 24.261249999999997,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 19.963749999999997
+  }
+ },
+ "wild_parsnip": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 442,
+   "n_test": 191,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 20.167539267015705,
+    "coverage": 0.8534031413612565,
+    "width": 57.12041884816754,
+    "early": 0.05235602094240838,
+    "region_error": 8.835714285714285,
+    "regions": 7
+   },
+   "test_null": {
+    "mae": 17.832460732984295,
+    "coverage": 0.8272251308900523,
+    "width": 55.0,
+    "early": 0.08900523560209424,
+    "region_error": 8.978571428571428
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 10.348666666666666,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 8.273666666666667
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 247,
+   "n_test": 63,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 21.317460317460316,
+    "coverage": 0.7936507936507936,
+    "width": 79.60317460317461,
+    "early": 0.14285714285714285,
+    "region_error": 9.75,
+    "regions": 2
+   },
+   "test_null": {
+    "mae": 19.793650793650794,
+    "coverage": 0.8412698412698413,
+    "width": 55.0,
+    "early": 0.12698412698412698,
+    "region_error": 11.0
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 9.733333333333333,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 9.041666666666666
+  }
+ },
+ "bittersweet": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 341,
+   "n_test": 100,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 17.09,
+    "coverage": 0.79,
+    "width": 18.57,
+    "early": 0.12,
+    "region_error": 2.950000000000003,
+    "regions": 1
+   },
+   "test_null": {
+    "mae": 16.75,
+    "coverage": 0.75,
+    "width": 37.0,
+    "early": 0.14,
+    "region_error": 9.200000000000003
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 13.648958333333333,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 3.5229166666666667
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 4932,
+   "n_test": 1604,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 34.12655860349127,
+    "coverage": 0.8460099750623441,
+    "width": 120.05985037406484,
+    "early": 0.08104738154613467,
+    "region_error": 18.251,
+    "regions": 50
+   },
+   "test_null": {
+    "mae": 34.20074812967581,
+    "coverage": 0.8472568578553616,
+    "width": 120.0,
+    "early": 0.07481296758104738,
+    "region_error": 18.053
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 19.974931568306754,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 19.734542861145183
+  }
+ },
+ "buckthorn": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 30,
+   "n_test": 47,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2019,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 112,
+   "n_test": 46,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 11.369565217391305,
+    "coverage": 0.782608695652174,
+    "width": 17.456521739130434,
+    "early": 0.10869565217391304,
+    "region_error": 1.7999999999999972,
+    "regions": 2
+   },
+   "test_null": {
+    "mae": 12.847826086956522,
+    "coverage": 0.6521739130434783,
+    "width": 21.900000000000006,
+    "early": 0.21739130434782608,
+    "region_error": 3.700000000000003
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": null,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 10.868713450292399
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1833,
+   "n_test": 808,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 29.790841584158414,
+    "coverage": 0.7685643564356436,
+    "width": 97.5519801980198,
+    "early": 0.08044554455445545,
+    "region_error": 21.90416666666667,
+    "regions": 24
+   },
+   "test_null": {
+    "mae": 29.81930693069307,
+    "coverage": 0.7698019801980198,
+    "width": 98.0,
+    "early": 0.07797029702970297,
+    "region_error": 21.485416666666666
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 21.061885964912282,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 19.71390350877193
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 9,
+   "n_test": 77,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2019,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "glossy_buckthorn": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 608,
+   "n_test": 151,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 21.94039735099338,
+    "coverage": 0.8410596026490066,
+    "width": 65.62251655629139,
+    "early": 0.052980132450331126,
+    "region_error": 5.300000000000001,
+    "regions": 4
+   },
+   "test_null": {
+    "mae": 20.794701986754966,
+    "coverage": 0.8145695364238411,
+    "width": 68.30000000000007,
+    "early": 0.08609271523178808,
+    "region_error": 6.362500000000001
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 8.290000000000001,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": 6.459583333333335
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 2343,
+   "n_test": 591,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 29.21319796954315,
+    "coverage": 0.7648054145516074,
+    "width": 96.74111675126903,
+    "early": 0.13367174280879865,
+    "region_error": 9.475000000000001,
+    "regions": 18
+   },
+   "test_null": {
+    "mae": 29.062605752961083,
+    "coverage": 0.7952622673434856,
+    "width": 91.0,
+    "early": 0.12351945854483926,
+    "region_error": 12.47777777777778
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 16.413604209799857,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 13.694692891649414
+  }
+ },
+ "norway_maple": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 322,
+   "n_test": 135,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 10.148148148148149,
+    "coverage": 0.7037037037037037,
+    "width": 18.785185185185185,
+    "early": 0.17037037037037037,
+    "region_error": 5.880000000000001,
+    "regions": 5
+   },
+   "test_null": {
+    "mae": 7.022222222222222,
+    "coverage": 0.837037037037037,
+    "width": 24.0,
+    "early": 0.1037037037037037,
+    "region_error": 4.080000000000001
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 5.027499999999999,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 5.443333333333333
+  },
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 478,
+   "n_test": 137,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 10.642335766423358,
+    "coverage": 0.8321167883211679,
+    "width": 21.715328467153284,
+    "early": 0.11678832116788321,
+    "region_error": 4.2125,
+    "regions": 4
+   },
+   "test_null": {
+    "mae": 6.635036496350365,
+    "coverage": 0.8175182481751825,
+    "width": 22.0,
+    "early": 0.13138686131386862,
+    "region_error": 4.0375
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 5.465,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 5.4005
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 140,
+   "n_test": 314,
+   "driver": "cold15_aug1",
+   "driver_label": "chilling below 15 \u00b0C since Aug 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 10.573248407643312,
+    "coverage": 0.8694267515923567,
+    "width": 39.98407643312102,
+    "early": 0.044585987261146494,
+    "region_error": 7.563636363636363,
+    "regions": 11
+   },
+   "test_null": {
+    "mae": 10.713375796178344,
+    "coverage": 0.8662420382165605,
+    "width": 43.10000000000002,
+    "early": 0.05732484076433121,
+    "region_error": 10.71363636363637
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 9.250000000000004,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 6.612500000000001
+  }
+ },
+ "johnsongrass": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 209,
+   "n_test": 0,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 35.36666666666667,
+   "years": [
+    2015,
+    2026
+   ],
+   "cv_error": 34.9
+  }
+ },
+ "giant_hogweed": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 6,
+   "n_test": 1,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2019,
+    2025
+   ],
+   "cv_error": null
+  }
+ },
+ "lesser_celandine": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 5683,
+   "n_test": 3881,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 10.93326462251997,
+    "coverage": 0.846946663231126,
+    "width": 34.80185519196083,
+    "early": 0.0984282401442927,
+    "region_error": 5.639156626506025,
+    "regions": 83
+   },
+   "test_null": {
+    "mae": 14.067766039680494,
+    "coverage": 0.8219531048698789,
+    "width": 45.0,
+    "early": 0.07420767843339346,
+    "region_error": 14.949397590361444
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 14.907017912428131,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 8.13307411628619
+  }
+ },
+ "burning_bush": {
+  "Breaking Leaf Buds": {
+   "kind": "fitted",
+   "n_train": 7,
+   "n_test": 59,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2018,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 674,
+   "n_test": 539,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 24.669758812615957,
+    "coverage": 0.7680890538033395,
+    "width": 71.75881261595548,
+    "early": 0.15955473098330242,
+    "region_error": 11.959999999999999,
+    "regions": 15
+   },
+   "test_null": {
+    "mae": 24.649350649350648,
+    "coverage": 0.7866419294990723,
+    "width": 71.70000000000005,
+    "early": 0.14842300556586271,
+    "region_error": 12.143333333333333
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 14.28111111111111,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 14.104722222222222
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 620,
+   "n_test": 0,
+   "driver": "cold15_p13",
+   "driver_label": "chilling below 15 \u00b0C once days are shorter than 13 h",
+   "publish": true,
+   "reason": null,
+   "test": null,
+   "test_null": null,
+   "validated_by": "year-grouped cross-validation (too few records for a held-out test)",
+   "cv_error_null": 11.18611111111111,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 6.755555555555554
+  }
+ },
+ "chinese_privet": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 2416,
+   "n_test": 582,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 10.757731958762887,
+    "coverage": 0.738831615120275,
+    "width": 26.52920962199313,
+    "early": 0.1718213058419244,
+    "region_error": 6.415789473684211,
+    "regions": 19
+   },
+   "test_null": {
+    "mae": 10.929553264604811,
+    "coverage": 0.6838487972508591,
+    "width": 34.0,
+    "early": 0.2852233676975945,
+    "region_error": 7.518421052631578
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 8.720805809280233,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 6.8542743880160755
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 1661,
+   "n_test": 265,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 79.19245283018869,
+    "coverage": 0.6150943396226415,
+    "width": 195.5320754716981,
+    "early": 0.25660377358490566,
+    "region_error": 53.725,
+    "regions": 10
+   },
+   "test_null": {
+    "mae": 84.80377358490566,
+    "coverage": 0.5849056603773585,
+    "width": 198.0,
+    "early": 0.3018867924528302,
+    "region_error": 63.125
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 43.88290165165165,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 44.22629504504505
+  }
+ },
+ "english_ivy": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 26,
+   "n_test": 9,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2016,
+    2026
+   ],
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 36,
+   "n_test": 14,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "pepperweed": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 121,
+   "n_test": 206,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 44.849514563106794,
+    "coverage": 0.8300970873786407,
+    "width": 153.44174757281553,
+    "early": 0.06796116504854369,
+    "region_error": 35.78333333333333,
+    "regions": 6
+   },
+   "test_null": {
+    "mae": 41.54368932038835,
+    "coverage": 0.8543689320388349,
+    "width": 150.0,
+    "early": 0.08737864077669903,
+    "region_error": 29.7
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 12.379999999999999,
+   "years": [
+    2014,
+    2026
+   ],
+   "cv_error": 18.72
+  }
+ },
+ "scotch_broom": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 689,
+   "n_test": 337,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 37.82789317507418,
+    "coverage": 0.7329376854599406,
+    "width": 58.74480712166172,
+    "early": 0.14836795252225518,
+    "region_error": 9.803846153846154,
+    "regions": 13
+   },
+   "test_null": {
+    "mae": 30.92581602373887,
+    "coverage": 0.6795252225519288,
+    "width": 55.200000000000045,
+    "early": 0.20771513353115728,
+    "region_error": 13.215384615384616
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 10.371428571428572,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 11.725714285714284
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 204,
+   "n_test": 91,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 44.120879120879124,
+    "coverage": 0.8351648351648352,
+    "width": 161.76923076923077,
+    "early": 0.0989010989010989,
+    "region_error": 7.999999999999997,
+    "regions": 3
+   },
+   "test_null": {
+    "mae": 42.52197802197802,
+    "coverage": 0.8021978021978022,
+    "width": 140.10000000000002,
+    "early": 0.0989010989010989,
+    "region_error": 14.53333333333333
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 19.24583333333333,
+   "years": [
+    2012,
+    2026
+   ],
+   "cv_error": 18.947916666666664
+  }
+ },
+ "himalayan_blackberry": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 0,
+   "n_test": 0,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "no annotated observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": null,
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 0,
+   "n_test": 0,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "no annotated observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": null,
+   "cv_error": null
+  }
+ },
+ "chinese_tallow": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 603,
+   "n_test": 96,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 17.8125,
+    "coverage": 0.8229166666666666,
+    "width": 35.854166666666664,
+    "early": 0.08333333333333333,
+    "region_error": 20.225,
+    "regions": 2
+   },
+   "test_null": {
+    "mae": 9.8125,
+    "coverage": 0.9479166666666666,
+    "width": 52.0,
+    "early": 0.010416666666666666,
+    "region_error": 6.725000000000001
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 11.403888888888886,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 7.3026388888888905
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 869,
+   "n_test": 166,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 54.006024096385545,
+    "coverage": 0.7710843373493976,
+    "width": 160.5843373493976,
+    "early": 0.0963855421686747,
+    "region_error": 35.32,
+    "regions": 5
+   },
+   "test_null": {
+    "mae": 50.325301204819276,
+    "coverage": 0.8554216867469879,
+    "width": 171.0,
+    "early": 0.08433734939759036,
+    "region_error": 30.82
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 28.397632575757573,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 27.630397727272726
+  },
+  "Colored Leaves": {
+   "kind": "fitted",
+   "n_train": 29,
+   "n_test": 74,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2020,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "cogongrass": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 16,
+   "n_test": 21,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2018,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "mile_a_minute": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 11,
+   "n_test": 3,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2012,
+    2024
+   ],
+   "cv_error": null
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 547,
+   "n_test": 265,
+   "driver": "shortday",
+   "driver_label": "day length shortening after midsummer",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 18.660377358490567,
+    "coverage": 0.7584905660377359,
+    "width": 41.52452830188679,
+    "early": 0.17358490566037735,
+    "region_error": 14.469999999999999,
+    "regions": 10
+   },
+   "test_null": {
+    "mae": 18.532075471698114,
+    "coverage": 0.7584905660377359,
+    "width": 41.0,
+    "early": 0.16226415094339622,
+    "region_error": 14.52
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 6.824242424242422,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 6.803030303030301
+  }
+ },
+ "teasel": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 337,
+   "n_test": 249,
+   "driver": "gdd10",
+   "driver_label": "degree-days above 10 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 25.369477911646587,
+    "coverage": 0.8112449799196787,
+    "width": 85.96787148594377,
+    "early": 0.040160642570281124,
+    "region_error": 9.1875,
+    "regions": 4
+   },
+   "test_null": {
+    "mae": 21.220883534136547,
+    "coverage": 0.8273092369477911,
+    "width": 67.4,
+    "early": 0.0642570281124498,
+    "region_error": 6.987500000000004
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 20.6125,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 14.7375
+  }
+ },
+ "poison_hemlock": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 1689,
+   "n_test": 1563,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 27.44977607165707,
+    "coverage": 0.8464491362763915,
+    "width": 71.98144593730007,
+    "early": 0.0671785028790787,
+    "region_error": 12.997872340425532,
+    "regions": 47
+   },
+   "test_null": {
+    "mae": 25.222008957133717,
+    "coverage": 0.854766474728087,
+    "width": 88.0,
+    "early": 0.06461932181701856,
+    "region_error": 20.632978723404257
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 25.8901554001554,
+   "years": [
+    2008,
+    2026
+   ],
+   "cv_error": 22.393679098679105
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 455,
+   "n_test": 361,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 43.878116343490305,
+    "coverage": 0.7700831024930748,
+    "width": 109.6371191135734,
+    "early": 0.07756232686980609,
+    "region_error": 23.65,
+    "regions": 11
+   },
+   "test_null": {
+    "mae": 43.16343490304709,
+    "coverage": 0.6952908587257618,
+    "width": 125.60000000000002,
+    "early": 0.12742382271468145,
+    "region_error": 27.16818181818182
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 41.15,
+   "years": [
+    2010,
+    2026
+   ],
+   "cv_error": 46.693333333333335
+  }
+ },
+ "swallowwort": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 182,
+   "n_test": 78,
+   "driver": "gdd0",
+   "driver_label": "degree-days above 0 \u00b0C since Jan 1",
+   "publish": false,
+   "reason": "not clearly better than a calendar-only model",
+   "test": {
+    "mae": 22.358974358974358,
+    "coverage": 0.717948717948718,
+    "width": 56.87179487179487,
+    "early": 0.1794871794871795,
+    "region_error": 5.0,
+    "regions": 3
+   },
+   "test_null": {
+    "mae": 19.923076923076923,
+    "coverage": 0.7307692307692307,
+    "width": 61.900000000000006,
+    "early": 0.19230769230769232,
+    "region_error": 7.349999999999999
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 6.6875,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": 6.962499999999999
+  },
+  "Fruiting": {
+   "kind": "fitted",
+   "n_train": 99,
+   "n_test": 30,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2015,
+    2026
+   ],
+   "cv_error": null
+  }
+ },
+ "yellow_flag": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 797,
+   "n_test": 605,
+   "driver": "gdd5",
+   "driver_label": "degree-days above 5 \u00b0C since Jan 1",
+   "publish": true,
+   "reason": null,
+   "test": {
+    "mae": 13.689256198347108,
+    "coverage": 0.828099173553719,
+    "width": 34.06446280991736,
+    "early": 0.08760330578512397,
+    "region_error": 7.126190476190477,
+    "regions": 21
+   },
+   "test_null": {
+    "mae": 15.16694214876033,
+    "coverage": 0.8132231404958677,
+    "width": 47.0,
+    "early": 0.12396694214876033,
+    "region_error": 13.25952380952381
+   },
+   "validated_by": "held-out years 2024+",
+   "cv_error_null": 16.836357142857143,
+   "years": [
+    2009,
+    2026
+   ],
+   "cv_error": 11.620357142857143
+  }
+ },
+ "tamarisk": {
+  "Flowering": {
+   "kind": "fitted",
+   "n_train": 84,
+   "n_test": 44,
+   "driver": null,
+   "driver_label": null,
+   "publish": false,
+   "reason": "too few observations",
+   "test": null,
+   "test_null": null,
+   "validated_by": null,
+   "cv_error_null": null,
+   "years": [
+    2011,
+    2026
+   ],
+   "cv_error": null
+  }
+ }
+}
